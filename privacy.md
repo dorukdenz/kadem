@@ -1,5 +1,7 @@
 # Kadem: Portföy Takibi — Gizlilik Politikası
 
+**Languages:** [Türkçe / English](privacy.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
+
 **Yürürlük tarihi:** 8 Aralık 2026
 **Geliştirici:** Doruk Deniz (İstanbul, Türkiye)
 **İletişim:** kademapp.support@gmail.com
@@ -132,3 +134,5 @@ If we update this policy, we will publish the new version on this page with its 
 ## 10. Contact
 
 For any privacy questions: **kademapp.support@gmail.com**
+
+*In case of any discrepancy between language versions, the English version prevails.*
