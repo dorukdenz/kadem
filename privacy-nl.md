@@ -1,6 +1,6 @@
 # Kadem: Portfoliotracker — Privacybeleid
 
-**Languages:** [Türkçe / English](privacy.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
+**Languages:** [Türkçe](privacy-tr.html) · [English](privacy-en.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
 
 **Ingangsdatum:** 8 december 2026
 **Ontwikkelaar:** Doruk Deniz (Istanbul, Turkije)

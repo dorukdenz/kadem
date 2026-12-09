@@ -1,6 +1,6 @@
 # Kadem : Suivi de portefeuille — Politique de confidentialité
 
-**Languages:** [Türkçe / English](privacy.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
+**Languages:** [Türkçe](privacy-tr.html) · [English](privacy-en.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
 
 **Date d'entrée en vigueur :** 8 décembre 2026
 **Développeur :** Doruk Deniz (Istanbul, Turquie)

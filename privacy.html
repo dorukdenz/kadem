@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadem — Privacy Policy</title>
+<script>
+  (function () {
+    var supported = ["tr", "en", "de", "fr", "es", "it", "pt", "nl"];
+    var langs = navigator.languages && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || "en"];
+    var target = "en";
+    for (var i = 0; i < langs.length; i++) {
+      var code = String(langs[i]).toLowerCase().split("-")[0];
+      if (supported.indexOf(code) !== -1) { target = code; break; }
+    }
+    window.location.replace("privacy-" + target + ".html");
+  })();
+</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+  a { color: #0366d6; }
+</style>
+</head>
+<body>
+<h1>Kadem — Privacy Policy</h1>
+<p>Choose your language:</p>
+<p>
+  <a href="privacy-tr.html">Türkçe</a> ·
+  <a href="privacy-en.html">English</a> ·
+  <a href="privacy-de.html">Deutsch</a> ·
+  <a href="privacy-fr.html">Français</a> ·
+  <a href="privacy-es.html">Español</a> ·
+  <a href="privacy-it.html">Italiano</a> ·
+  <a href="privacy-pt.html">Português</a> ·
+  <a href="privacy-nl.html">Nederlands</a>
+</p>
+</body>
+</html>

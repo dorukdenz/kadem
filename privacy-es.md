@@ -1,6 +1,6 @@
 # Kadem: Seguimiento de cartera — Política de privacidad
 
-**Languages:** [Türkçe / English](privacy.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
+**Languages:** [Türkçe](privacy-tr.html) · [English](privacy-en.html) · [Deutsch](privacy-de.html) · [Français](privacy-fr.html) · [Español](privacy-es.html) · [Italiano](privacy-it.html) · [Português](privacy-pt.html) · [Nederlands](privacy-nl.html)
 
 **Fecha de entrada en vigor:** 8 de diciembre de 2026
 **Desarrollador:** Doruk Deniz (Estambul, Turquía)
